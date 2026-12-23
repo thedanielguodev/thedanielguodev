@@ -22,7 +22,7 @@ React · Node.js · Cloudflare Workers and D1 · Gemini<br>[baselinecoach.app](h
 
 Eighteen years of federal homeless counts matched to state wildfire records across 44 regions. The two are essentially uncorrelated. I then asked three AI models to estimate that relationship without showing them the counts, found that my own first trials had leaked, and reran all of them.
 
-Python · D3 · MapLibre<br>[dashboard](https://research.danielguo.xyz) · [code and data](https://github.com/thedanielguodev/coc)
+Python · D3 · MapLibre<br>[dashboard](https://research.danielguo.xyz) · [code and data](https://github.com/thedanielguodev/wildfire-homelessness-ai)
 
 <br>
 
