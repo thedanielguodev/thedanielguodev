@@ -18,11 +18,11 @@ Turns a phone video of tennis or pickleball into a written coaching report. Most
 
 React · Node.js · Cloudflare Workers and D1 · Gemini<br>[baselinecoach.app](https://www.baselinecoach.app)
 
-### Wildfire and homelessness in California
+### Bigger Fires, Stronger Correlations?
 
-Eighteen years of federal homeless counts matched to state wildfire records across 44 regions. The two are essentially uncorrelated. I then asked three AI models to estimate that relationship without showing them the counts, found that my own first trials had leaked, and reran all of them.
+My paper on how AI estimates the link between wildfire and homelessness in California. I gave three AI models the fire history of the state's 44 homelessness regions and compared their guesses to the actual data. One model's average was almost exactly right, but it guessed higher for places with more buildings destroyed, which the data doesn't show. A good average can hide a wrong regional pattern.
 
-Python · D3 · MapLibre<br>[dashboard](https://research.danielguo.xyz) · [code and data](https://github.com/thedanielguodev/wildfire-homelessness-ai)
+Python · D3 · MapLibre<br>[paper and interactive map](https://research.danielguo.xyz) · [code and data](https://github.com/thedanielguodev/wildfire-homelessness-ai)
 
 <br>
 
