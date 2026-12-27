@@ -22,7 +22,7 @@ React · Node.js · Cloudflare Workers and D1 · Gemini<br>[baselinecoach.app](h
 
 My paper on how AI estimates the link between wildfire and homelessness in California. I gave three AI models the fire history of the state's 44 homelessness regions and compared their guesses to the actual data. One model's average was almost exactly right, but it guessed higher for places with more buildings destroyed, which the data doesn't show. A good average can hide a wrong regional pattern.
 
-Python · D3 · MapLibre<br>[paper and interactive map](https://research.danielguo.xyz) · [code and data](https://github.com/thedanielguodev/wildfire-homelessness-ai)
+Python · D3 · MapLibre<br>[abstract and interactive map](https://research.danielguo.xyz) · [code and data](https://github.com/thedanielguodev/wildfire-homelessness-ai)
 
 <br>
 
